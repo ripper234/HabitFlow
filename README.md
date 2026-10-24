@@ -80,6 +80,10 @@ Example:
 
 User receives reminders.
 
+New habits start at an initial reminder frequency.
+
+As the habit becomes established, that frequency is lowered as needed.
+
 Frequency adapts based on:
 
 - Completion
